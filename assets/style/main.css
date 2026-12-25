@@ -1,4 +1,6 @@
-@import url(http://fonts.googleapis.com/css?family=Roboto:300,700);
+@font-face{font-family:'Roboto';font-weight:300;font-display:swap;src:url('roboto-latin-300-normal.woff2') format('woff2')}
+@font-face{font-family:'Roboto';font-weight:700;font-display:swap;src:url('roboto-latin-700-normal.woff2') format('woff2')}
+
 html {
   box-sizing: border-box; }
 
@@ -400,7 +402,7 @@ section {
     min-height: 50vh; }
 
   #fold .cycle-bg-image {
-    background-image: url(/assets/img/fold-bg.png) !important;
+    background-image: url(../img/fold-bg.png) !important;
     opacity: 1 !important; }
   #fold img.logo {
     margin: 2rem auto;
